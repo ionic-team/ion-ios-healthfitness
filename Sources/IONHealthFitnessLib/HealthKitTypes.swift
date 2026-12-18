@@ -136,6 +136,7 @@ class HealthKitTypes {
         HealthTypeEnum.sleepAnalysis.rawValue: [sleepAnalysis],
         HealthTypeEnum.oxygenSaturation.rawValue: [oxygenSaturation],
         HealthTypeEnum.activeEnergyBurned.rawValue: [activeEnergyBurned],
+        HealthTypeEnum.activeCaloriesBurnedAlias: [activeEnergyBurned],
         HealthTypeEnum.basalEnergyBurned.rawValue: [basalEnergyBurned],
         HealthTypeEnum.bodyFatPercentage.rawValue: [bodyFatPercentage],
         HealthTypeEnum.bodyTemperature.rawValue: [bodyTemperature],
@@ -161,6 +162,7 @@ class HealthKitTypes {
     lazy var fitnessVariablesDict: [String: [HealthKitVariable]] = [
         HealthTypeEnum.stepCount.rawValue: [stepCount],
         HealthTypeEnum.activeEnergyBurned.rawValue: [activeEnergyBurned],
+        HealthTypeEnum.activeCaloriesBurnedAlias: [activeEnergyBurned],
         HealthTypeEnum.distance.rawValue: [distance],
         HealthTypeEnum.walkingSpeed.rawValue: [walkingSpeed]
     ]
