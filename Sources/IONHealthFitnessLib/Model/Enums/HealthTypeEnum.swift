@@ -25,6 +25,13 @@ enum HealthTypeEnum: String {
         
 }
 
+extension HealthTypeEnum {
+    /// Alias of `activeEnergyBurned` (`CALORIES_BURNED`). HealthKit has no "total calories" type,
+    /// so on iOS both names return active energy only. Kept so the same variable name can be used
+    /// on Android, where `CALORIES_BURNED` is total (active + basal) and this one is active only.
+    static let activeCaloriesBurnedAlias = "ACTIVE_CALORIES_BURNED"
+}
+
 // MARK: - WorkoutTypeEnum
 public enum WorkoutTypeEnum: String {
     case americanFootball = "AMERICAN_FOOTBALL"
@@ -192,7 +199,7 @@ extension VariableType {
         case HealthTypeEnum.bloodPressure.rawValue: result = .bloodPressure
         case HealthTypeEnum.sleepAnalysis.rawValue: result = .sleepAnalysis
         case HealthTypeEnum.oxygenSaturation.rawValue: result = .oxygenSaturation
-        case HealthTypeEnum.activeEnergyBurned.rawValue: result = .activeEnergyBurned
+        case HealthTypeEnum.activeEnergyBurned.rawValue, HealthTypeEnum.activeCaloriesBurnedAlias: result = .activeEnergyBurned
         case HealthTypeEnum.bodyFatPercentage.rawValue: result = .bodyFatPercentage
         case HealthTypeEnum.basalEnergyBurned.rawValue: result = .basalEnergyBurned
         case HealthTypeEnum.bodyTemperature.rawValue: result = .bodyTemperature

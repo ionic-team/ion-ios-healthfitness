@@ -12,6 +12,7 @@
 - Fitness Variables
     - Steps
     - Calories Burned
+    - Active Calories Burned (alias of Calories Burned on iOS)
     - Distance
     - Walking Speed
 - Profile Variables
