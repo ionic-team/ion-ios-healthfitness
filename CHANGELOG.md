@@ -1,3 +1,10 @@
+# [2.1.0](https://github.com/ionic-team/ion-ios-healthfitness/compare/2.0.0...2.1.0) (2026-12-21)
+
+
+### Features
+
+* add ACTIVE_CALORIES_BURNED alias for CALORIES_BURNED ([#5](https://github.com/ionic-team/ion-ios-healthfitness/issues/5)) ([cf38a28](https://github.com/ionic-team/ion-ios-healthfitness/commit/cf38a2857f46a56bcce91ce3edc9e259b1098517))
+
 # [2.0.0](https://github.com/ionic-team/ion-ios-healthfitness/compare/1.0.1...2.0.0) (2026-10-07)
 
 
